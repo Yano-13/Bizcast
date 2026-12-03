@@ -696,7 +696,7 @@ erDiagram
 | 期間 | CONTENT.scheduled_date／published_date、CAMPAIGN.start_date／end_date | CONTENT・CAMPAIGN | 期間の軸（投稿予定日か公開日か）は画面で選択（[OI-24](01-requirements-usecases.md#4-未決事項リスト)） |
 | 担当者 | CONTENT.owner_user_id（表示は USER.display_name） | CONTENT | |
 | Status | CONTENT.status | CONTENT | |
-| 投稿文（本文検索） | CONTENT_VERSION.body（最新版のみ） | CONTENT_VERSION | 過去版を検索対象にするかは未決（[ユーザー確認事項](#9-ユーザー確認事項)） |
+| 投稿文（本文検索） | CONTENT_VERSION.body（最新版のみ） | CONTENT_VERSION | 過去版を検索対象にするかは未決（[ユーザー確認事項](#9-ユーザー確認事項の回答結果)） |
 | 補助 | CONTENT.content_title、CONTENT.is_active、CONTENT.expires_at、CONTENT.updated_at | CONTENT | 一覧の並び替え・警告の絞り込み |
 
 - 検索は**閲覧権限でフィルタした結果**に対して行う（SHARE_GRANT・作成者による絞り込み。権限判定はサブタスク3）。
